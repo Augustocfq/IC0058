@@ -1,0 +1,1602 @@
+[
+  {
+    "frase":"O primeiro critério foi a disponibilidade gratuita na internet, assegurando que as epístolas tivessem difusão autorizada pelos autores e acesso livre.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"desenvolvem um corpus com sete idiomas de baixo recurso, e propõem o Meta4XNLI para inferência textual com metáforas em inglês e espanhol, combinando traduções humanas e anotações automáticas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A avaliação da preservação de informação entre as línguas pode então ser realizada por meio de uma função de similaridade S(·, ·) entre o texto original e sua retrotradução por Qualidade(M) = S(Torig, T ′ orig), em que S pode representar métricas como BLEU, BERTScore ou CO- MET.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A diferença entoacional também se caracteriza na mudança de posição dos sintagmas e indicam que o sujeito ou o objeto foi deslocado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse contexto, tem-se como oportunidade de trabalhos futuros a repetição dos experimentos incluindo a etapa de otimização dos hiperparâmetros, a fim de avaliar se haveria mudança nos resultados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Resultados preliminares Os resultados obtidos demonstram padrões afetivos, temporais e temáticos que reforçam a hipótese inicial do projeto: há uma relação entre narrativas indígenas e contextos de desinformação, exclusão e resistência.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Mas também indicam a necessidade de uma análise refinada em casos de discordância entre modelos e de identificação de traduções em sentido literal.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Se necessário, o conteúdo é particionado de forma coerente, observando início e fim de tags granulares.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Em uma primeira frente, coletamos um novo corpus jurídico para o português do Brasil, nomeado PortJur, e o anotamos segundo o modelo gramatical internacional Universal Dependencies (UD), que tem sido amplamente adotado pela comunidade mundial de PLN.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Esse uso seletivo se apoia em evidências de que diferentes cabeças de atenção apresentam especializações funcionais distintas, o que permite extrair sinais linguísticos úteis mesmo a partir de um subconjunto do modelo.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"que, ao desenvolver o corpus MAZEA para análise de resumos em inglês, investigou a concordância entre anotadores humanos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Análise de Resultados A avaliação do desempenho dos modelos treinados com os conjuntos de dados do IWSLT, distribuídos ao longo dos anos, evidencia uma tendência consistente de aprimoramento à medida que são utilizados dados mais recentes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Considerando estes antecedentes, neste trabalho propomos uma abordagem baseada em PLN que integra três níveis de análise: (1) verificação ortográfica via distância de Damerau-Levenshtein, (2) validação gramatical através da comparação de POS tags, e (3) avaliação semântica das respostas.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Embora muito utilizada para classificação binária, a regressão logística também pode ser estendida para tarefas de classificação multiclasses.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Inicialmente foram adotados os mesmos valores dos hiperparâmetros de Task 1, subtask A: 9 épocas, seed de [1,5], batch de 32, taxa de aprendizado de 2e−5 e sem a utilização de dropout e weight decay.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"As principais características desses textos são palavras não reconhecidas por POS taggers, com muitos acrônimos e abreviações, com erros de ortografia, expressões numéricas, falta de pontuação, elipses, entre outros exemplificados por, p.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"[2024], contendo 1.458 frases em português e suas traduções em inglês, as quais foram realizadas por meio da API do Google Translate.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Corpus e pré-processamento O corpus utilizado é composto por 1157 cartas extraídas do conjunto de dados, via web scraping.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Na fase de validação do método, os resultados apontaram para a alta correlação de Spearman (ρ = 0,832) entre os scores gerados pela correção automática e os atribuídos pela especialista, sugerindo forte alinhamento entre as avaliações.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A tarefa de anotar e classificar movimentos retóricos, no entanto, apresenta desafios intrínsecos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"GPT-4o (temp 0,3) 0,050 0,460 0,120 0,179 0,251 0,722 327,391 339,652 0,694 0,719 GPT-4o (temp 0,5) 0,048 0,450 0,116 0,176 0,247 0,724 329,680 339,904 0,700 0,721 GPT-4o (temp 0,7) 0,051 0,454 0,119 0,181 0,253 0,723 327,388 340,269 0,694 0,720 Sabiá-3 (temp 0,3) 0,049 0,459 0,122 0,182 0,257 0,724 325,655 337,634 0,693 0,718 Sabiá-3 (temp 0,5) 0,048 0,460 0,124 0,183 0,255 0,721 322,328 334,914 0,694 0,720 Sabiá-3 (temp 0,7) 0,048 0,459 0,126 0,184 0,251 0,724 324,679 337,422 0,695 0,722 Command-R+ (temp 0,3) 0,056 0,466 0,128 0,184 0,267 0,723 335,000 338,428 0,713 0,720 Command-R+ (temp 0,5) 0,062 0,478 0,134 0,189 0,270 0,726 332,396 337,602 0,711 0,722 Command-R+ (temp 0,7) 0,057 0,470 0,126 0,186 0,268 0,732 332,197 338,477 0,710 0,724 5.2.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Avaliação dos resultados A avaliação dos resultados obtidos pela modelagem de tópicos foi conduzida por duas abordagens complementares: uma avaliação qualitativa, baseada na interpretação empírica dos agrupamentos gerados, e uma avaliação quantitativa, fundamentada em métricas amplamente utilizadas na literatura.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"são as mesmas sentenças após a revisão dos linguistas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A automação de processos no meio jurídico brasileiro tem ganhado destaque nos últimos anos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Dentre todos os modelos utilizados, os que foram desenvolvidos neste artigo e treinados especificamente para a tarefa de Classificação de Notícias Falsas superaram os modelos pré-treinados com fine-tuning em todos os indicadores de desempenho observados, apesar de serem consideravelmente menores e menos complexos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Conclusão A implementação do modelo acima demonstrou que há uma complexidade inerente ao processamento computacional da linguagem falada, especialmente, no que se refere à prosódia da língua.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Para tanto, as seções a seguir descrevem os métodos utilizados na segmentação e modelização da informação lexical como LOD, com particular atenção às estratégias empregadas para preservar integralmente o conteúdo textual dos verbetes de modo compatível com o vocabulário das ontologias, bem como as técnicas de mapeamento e interligação das entradas dos dicionários à coleção de lemas da LiLa Knowledge Base.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Número de trabalhos em cada área de pesquisa no CorpusDT Feltrim.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Os desenvolvedores do BioBERT partiram da hipótese de que a aplicação direta de modelos de uso geral produz resultados insatisfatórios em domínios especializados devido à diferença na distribuição de vocabulário e na complexidade dos textos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em vez de explorar toda a arquitetura, concentra-se nos fragmentos mais informativos do mecanismo de selfattention, buscando maximizar interpretabilidade e eficiência.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesta etapa, não foi realizado TF-IDF no vocabulário pois a classe CountVectorizer do BERTopic implementa isso posteriormente.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Esta lista permite observar, por exemplo, que as formas verbais no particípio representam a maior parte das ocorrências (2.796 ocorrências de um total de 9.150), ilustrando o caráter objetivo e despersonalizado desse discurso.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Distribuiç ão das classes no conjunto de dados aumentado.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No âmbito de índices de leiturabilidade, observa-se um valor ligeiramente inferior para o Índice de Brunet e um valor ligeiramente superior para a Estatística de Honoré no conjunto Essay-BR, ambos sugerindo uma leve maior complexidade nesse corpus.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Indicadores (com desvio padrão) do Nilc-Metrix por exame.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"É importante ressaltar que a VC só foi observada nos modelos menores, aparecendo em mais de 50% das respostas geradas, configurando-se como o principal viés encontrado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A análise qualitativa mostrou que os casos de não detecção (FN) concentraram-se em expressões com inserções não canônicas, flexões raras ou estrutura sintática interrompida — fenômenos que desafiam a coerência atencional típica entre os componentes da MWE.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse aspecto, ele apresenta uma regular capacidade de identificar corretamente as duas classes quando a previsão está correta.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Por este motivo, no pipeline de criação dos modelos não foi incluída a etapa de otimização dos hiperparâmetros.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"- Lista de Palavras de Conteúdo.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Autores em desenvolveram o dataset NCTTI e concluíram que as representações geradas pelos modelos à época não capturavam adequadamente a variabilidade da idiomaticidade em diferentes sentenças, quando comparados com anotadores humanos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para mais, a investigação do corpus ArguGPT (com redações do WECCL, TOEFL e GRE) revela que redações geradas por máquina têm sintaxe mais complexa, mas diversidade lexical reduzida e coesão distinta dos textos humanos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Antes e Depois do processo de preparação de um texto para anotação Antes: Art.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Em suma, este estudo reforça a importância de aplicações em processamento de linguagem natural para o desenvolvimento de instrumentos e matrizes de avaliação para o acompanhamento próximo e sistemático da leitura, contribuindo para a educação de qualidade.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Self-Attention e CRF BRNN Na etapa Self-Attention e CRF BRNN, o mecanismo de self-attention foi implementado para permitir que o modelo direcione sua atenção para partes específicas do texto durante a previsão.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse cenário, aproveitar recursos já disponíveis em inglês para gerar um corpus de metáforas em português brasileiro surge como uma alternativa promissora, embora envolta em desafios linguísticos, culturais e metodológicos.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"A análise inclui seis LLMs de propósito geral, majoritariamente de menor porte por razões de custo computacional e preocupações ambientais, além de três modelos ajustados para tradução.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"BLEURT e Kiwi-XL reforçam essa distinção, enquanto BERTScore e métricas baseadas em COMET apresentam valores elevados e pouca diferenciação entre classes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"É especialmente útil para tarefas como reconhecimento de entidades nomeadas e desambiguação de referências em textos jurídicos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para a análise qualitativa dos erros, foram geradas visualizações como curvas de aprendizado e matrizes de confusão.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Contudo, tal não é sistemático: no corpus, o modelo conseguiu reconhecer corretamente ”orta de Dom Alvoro”, apesar da variância do ”h” inicial.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"• Deleção Aleatória: Palavras foram removidas com uma baixa probabilidade (p=0,1) como forma de regularização, forçando o modelo a não depender excessivamente de palavras-chave específicas e a focar no contexto geral.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A interoperabilidade semântica, por sua vez, resulta do uso de um modelo comum de referência para a troca de informações, que permite que dois sistemas sejam capazes de interpretar automaticamente e de maneira precisa a informação compartilhada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Já os modelos especializados em tradução foram utilizados em suas configurações de instrução padrão.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Avaliar o desempenho de LLMs nessas condições representa um desafio expressivo, tanto do ponto de vista da geração quanto da avaliação, e impõe a necessidade de metodologias específicas, conjuntos de dados de referência e métricas sensíveis à qualidade discursiva em várias dimensões.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Ainda segundo os organizadores do projeto, essas cartas são escritas para “explicar o que é viver bem, para dizer como se sentem ameaçados e como querem sobreviver e morrer em suas terras ancestrais”.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Pelo que se conhece, não há outros corpora jurídicos anotados com UD para o português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"BERT pt-BR IWSLT 2012, OBRAS (crossdomain) Vírgula, ponto, interrogação Avaliação comparativa entre modelos clássicos e BERT para pt-BR Lima et al.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Ademais, modelos pré-treinados na classificação de notícias falsas na língua Portuguesa também serão apresentados e confrontados com os resultados obtidos com os modelos anteriores.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Avaliação Geral As anotadoras tiveram 66% de acordo geral, preferindo a abordagem estruturada em 52% das vezes, Figura 3.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No caso das metáforas linguísticas (Tabela 6), o ICC3k apontou alta consistência entre os modelos tanto nas métricas lexicais quanto nas semânticas gerais, possivelmente favorecida pelo contexto envolvente da metáfora.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Embora promissor, o trabalho não integra critérios gramaticais ou tolerância a erros ortográficos, limitando sua aplicação prática.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em contrapartida, destaca a importância de investigar arquiteturas com menor custo computacional, uma vez que, conforme exposto por, modelos como o BERT demandam mais recursos, dificultando sua aplicação em contextos de menor escala.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Apenas escreva a frase traduzida, nada além disso.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Aqui abordaremos o tratamento de XML (eXtensible Markup Language), formato amplamente utilizado e recomendado pelo W3C, que permite representar relações complexas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No estudo MMTE, um corpus anotado, avaliou-se a tradução figurativa entre inglês, chinês e italiano, evidenciando ganhos semânticos com LLMs como GPT-4o e Gemini-1.0-pro, mas com limitações culturais, especialmente no chinês.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Intraclass Correlation Coefficient (ICC3k) no dataset manual data.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Na subcategoria FLORA CEREAL, verificou-se que expressões com alternância gráfica ”s\/c” em início de palavra, por exemplo ”sevada” e ”senteyo”, não foram reconhecidas, pelo que a diferença gráfica entre a normalizada e a não normalizada parece, aqui, ter tido grande impacto.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os demais, foram acessados pelo Chatbot Arena.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Wagner propõe uma estrutura para a rotulagem automática da prosódia focada na detecção de sílabas acentuadas, limites de frases e no reconhecimento de acentos de altura e tons de contorno, utilizando modelos de classificação baseados em vetores de características acústicas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Conclusões Apresentamos o LattesRex, um agente conversacional baseado em LLMs, projetado para lidar com currículos da Plataforma Lattes por meio de dados estruturados.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"A abordagem estruturada que utiliza o GPT-4o foi preferida 52% das vezes, enquanto a abordagem monolítica, 48%.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O corpus foi avaliado por meio do treinamento de sistemas de tradução automática estatística (SMT) e neural (NMT), ambos superando o desempenho do Google Translate na métrica BLEU.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Este trabalho amplia essas investigações ao explorar, em escala, a capacidade de LLMs na tradução metafórica entre inglês e português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Essa constatação reforça que, em todos os casos em que foram observadas diferenças estatísticas, essas diferenças foram de fato relevantes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O algoritmo faz uso da função logística, f(x) = 1+e−x, para modelar uma variável de saída binária.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Este trabalho organiza-se em cinco seções, sendo a primeira, introdutória.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em função dessa origem e da ampla disponibilidade de ferramentas para o inglês, é comum que tarefas como análise de sentimentos e classificação de textos sejam precedidas pela tradução do conteúdo original para o inglês, a fim de possibilitar sua execução com maior suporte tecnológico.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse contexto, têm surgido plataformas especializadas que oferecem tecnologia para acesso e manipulação de documentos jurídicos, assim como tem crescido o número de grupos que utilizam corpora para o estudo da linguagem jurídica no Brasil, particularmente nas pesquisas de análise de discurso e nos estudos terminológicos e tradutórios (por exemplo, e ).",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Cada um desses modelos passou por um processo de fine-tuning, no qual foi realizado um treinamento reduzido - de até 3 épocas -, utilizando os mesmos dados e holdout empregados no treinamento dos modelos propostos, para adequar os pré-treinados à tarefa de classificação de notícias falsas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Gemma-2-9B (temp 0,3) 0,037 0,417 0,108 0,185 0,240 0,726 319,161 329,502 0,695 0,717 Gemma-2-9B (temp 0,5) 0,037 0,417 0,107 0,186 0,239 0,725 320,399 331,444 0,695 0,718 Gemma-2-9B (temp 0,7) 0,035 0,412 0,107 0,182 0,241 0,724 320,720 330,827 0,698 0,719 Llama-3.1-8B (temp 0,3) 0,039 0,432 0,108 0,187 0,240 0,711 328,475 334,499 0,707 0,720 Llama-3.1-8B (temp 0,5) 0,035 0,417 0,104 0,182 0,229 0,704 329,821 332,678 0,707 0,714 Llama-3.1-8B (temp 0,7) 0,035 0,419 0,103 0,184 0,233 0,707 326,232 332,687 0,702 0,717 Mistral-7B (temp 0,3) 0,033 0,367 0,091 0,163 0,211 0,709 310,412 313,771 0,675 0,684 Mistral-7B (temp 0,5) 0,024 0,343 0,085 0,157 0,197 0,707 309,598 313,842 0,672 0,682 Mistral-7B (temp 0,7) 0,028 0,357 0,087 0,159 0,206 0,709 317,960 322,510 0,681 0,692 Phi-3-7B (temp 0,3) 0,027 0,388 0,095 0,175 0,222 0,724 321,239 336,933 0,685 0,718 Phi-3-7B (temp 0,5) 0,029 0,380 0,100 0,172 0,222 0,726 321,793 332,709 0,692 0,716 Phi-3-7B (temp 0,7) 0,027 0,381 0,096 0,166 0,223 0,721 326,117 337,637 0,691 0,715 Qwen-2.5-7B (temp 0,3) 0,021 0,353 0,092 0,165 0,203 0,684 320,769 337,366 0,676 0,711 Qwen-2.5-7B (temp 0,5) 0,023 0,357 0,093 0,166 0,203 0,687 322,607 340,279 0,679 0,716 Qwen-2.5-7B (temp 0,7) 0,026 0,371 0,099 0,167 0,218 0,725 324,260 336,554 0,690 0,716 (B) Modelos abertos maiores Model BLEU ROUGE BERTScore CTC R1 R2 RL RLs F1 ins adr.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Por fim, a arquitetura inclui uma rede highway com duas camadas, cuja função é facilitar o fluxo de informações e a aprendizagem em redes profundas por meio de mecanismos de gating, que controlam quais conexões são mais relevantes durante o processo de treinamento.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Por isso, os passos seguintes envolvem acréscimos no número de amostras de treinamento para esta classe específica, ajustes de parâmetros das redes neurais, revisão das características usadas pelo modelo, aplicação de técnicas de balanceamento das classes, uma vez que os dados originais tem menos exemplos de frases anti topicalizadas do que as outras.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A maior incidência de alucinações nos modelos menores reflete-se na predominância do critério de corretude nesses casos, que cai drasticamente na análise dos modelos maiores.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O estudo concentrou-se exclusivamente nesses três sinais, dada a sua relevância na construção de textos mais claros e compreensíveis.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Inclui 50 expressões estrangeiras, em sua maioria em latim, como “habeas corpus” e “fumus boni iuris”, que são frequentemente empregadas em decisões e pareceres jurídicos e que marcam erudição e autoridade.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Avaliação Experimental Para comparar os resultados obtidos pelos dois idiomas, foi utilizado o teste de T de Student, que é um teste estatístico utilizado para comparar médias entre dois grupos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O trabalho de compara textos acadêmicos humanos e de LLMs em inglês, destacando que o primeiro grupo tem maior riqueza lexical, estilo autoral evidente e precisão factual superior.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os resultados foram salvos diretamente no DataFrame, com os campos sentiment e sentiment score.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O Diplomatrix-BR-gen inclui 390 redações geradas por 13 LLMs e 12 métricas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Portanto, os erros não são aleatórios, mas seguem um padrão lógico que destaca a complexidade da tarefa, o que, reforça a capacidade do modelo em capturar as distinções mais evidentes.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Tais vieses são particularmente prejudiciais para comunidades marginalizadas, uma vez que podem reforçar desigualdades históricas por meio de respostas distorcidas ou omissões, impactando, por exemplo, a forma como narrativas sobre grupos minoritários são validadas ou invalidadas em processos de checagem de informações.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A classificação é feita com base na dimensão dos sintagmas que definem os sujeitos e os objetos, no tipo de verbo e na posição do objeto e do sujeito nas frases.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Algarismos arábicos (cardinais) são quantificadores quando estão à esquerda do nominal e são dependentes da relação nummod, por exemplo, “1 ano de prisão”.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O estudo evidencia o potencial de generalização e especialização dessas arquiteturas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para o número de épocas, foi definido um limite superior de 20, com a implementação de Early Stopping com tolerância de 3 épocas monitorando o F1-Score de validação, garantindo que o treinamento fosse interrompido no ponto ótimo.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Componente vertical: Retrotradução O componente vertical de avaliação visa atestar a qualidade direta da tradução automática de metáforas com LLMs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O método proposto fundamenta-se na extração de atenção direcionada (camada 2, cabeça 3), cálculo de similaridade com embeddings da sentença e aplicação de filtros estruturais para penalizar ocorrências literais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para alinhar o nível de detalhe do modelo (que distingue VERB de AUX) com a anotação humana (que trata ambos como “verbo”), implementou-se uma regra de mapeamento que agrupa a predição AUX na categoria VERB para fins de avaliação, garantindo uma comparação justa.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Por exemplo, em “Essas justificativas encerram res inter alios acta em relação ao compromissário adquirente”, a expressão refere-se a um princípio relativo a contratos, e se liga ao predicado “encerram” pela relação obj.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os textos jurídicos redigidos por integrantes do poder legislativo (leis) constituem 49,28% das sentenças do corpus e 52,53% dos tokens.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Segundo, mais de quatro a cada dez brasileiros acreditam encontrar informações falsas diariamente, o que evidencia a relevância do problema, bem como a importância de estudar e desenvolver técnicas para conter a propagação da desinformação.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Adicionalmente, o escore de s recebe incremento de +boost = 0, 20 se a sequência coincide lexicalmente com uma expressão da lista de referência.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Da forma como está, o uso do recurso por latinistas, linguistas e lexicógrafos depende do conhecimento de linguagem SPARQL.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O token itemizador varia muito: ora são empregados numerais ordinais, ora são empregados numerais romanos, ora são empregadas letras.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Há conjuntos de itens que têm função de sujeito, de objeto, de adjunto adverbial, etc.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Nestes textos, a riqueza vocabular e o uso de metáforas diminuem a frequência de coocorrência literal de termos semanticamente relacionados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"árvores de sentenças no Arborator.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"De fato, é efetiva e predominante a ordem direta (SVO), todavia, as relações sintáticas com estruturas topicalizadas e anti topicalizadas são amplamente usadas, em especial, na modalidade falada.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"• Aderência – A resposta segue adequadamente a instrução fornecida pelo usuário.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O gráfico 1 destaca as etiquetas7 UPOS mais alteradas na pós-edição humana, 4Toolkit de PLN desenvolvido pelo grupo de PLN de Stanford, tem suporte para as DU e usa modelos de aprendizagem de máquina profundo com grande precisão.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A detecção foi confirmada com base na presença da expressão na lista de referência, em sua estrutura sintática típica (verbo + objeto direto), e na ausência de padrões indicativos de uso literal.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Configurações incluem temperature = 1,0, top p = 0,95 e max tokens = 200.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A integração da classificação Qualis com dados da plataforma foi proposta com o lançamento do QLattes, uma extensão de navegador que enriquece CVs com informações do Qualis.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Resultados Os resultados obtidos demonstram a eficácia do método proposto para a detecção automática de expressões idiomáticas em português brasileiro.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O objetivo foi “cientificar” os modelos sobre a necessidade de um cuidado extra na tradução e, assim, avaliar o impacto dessa instrução na produção final.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O propósito do modelo OntoLex-lemon é prover os principais elementos necessários para a construção de léxicos computacionais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Seção 4 descreve os resultados alcançados de acordo com as métricas definidas, e, por fim as Considerações Finais na Seção 5 2.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A segunda, denominada newsnet, é composta por 2.592 exemplos, dos quais 1.410 são anotados como metáforas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Notícias provenientes de diferentes fontes, jornalísticas ou não, trazem consigo uma variedade de vocabulário e assuntos abordados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A composição deste corpus, extraída do trabalho original de Feltrim, é detalhada na Tabela 1.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Utilizando uma metodologia qualitativa, foram reunidos mais de mil documentos, classificados segundo quatro critérios baseados na literatura sobre o tema e na definição dos sujeitos da pesquisa.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Representação da informação A representação da informação é uma das quatro atividades que constituem o processo informacional – junto com descrição, análise e classificação; de caráter investigativo, e não apenas objetivo ou descritivo, envolve uma análise conceitual prévia cujo resultado deve ser traduzido, isto é, convertido em determinado conjunto de termos de indexação para fins de recuperação da informação.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"13”) e concessiva (“A permanência da criança ….",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Denominamos essa estratégia de abordagem monolítica, uma vez que ela desconsidera a estrutura interna do documento.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Com base nesses parâmetros, o escore final atribuído a uma sequência candidata s é descrito na Equação 1.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A produção de textos científicos exige não apenas domínio técnico do assunto, mas também uma organização retórica coerente, frequentemente realizada de maneira intuitiva pelos autores.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Disponibilidade de Dados e Códigos O conjunto de dados anonimizado utilizado para a avaliação, bem como o código-fonte completo da classe NLPcloze e os notebooks utilizados para as análises apresentadas neste trabalho, estão publicamente disponíveis em um repositório no GitHub para fins de reprodutibilidade e reuso: https:\/\/github.com\/tuliosg\/nlp-cloze.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A seguir, apresenta-se o detalhamento do diagrama em blocos da metodologia proposta, que representa o funcionamento geral do sistema, conforme ilustrado na Figura 1.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A análise qualitativa evidenciou quais os critérios mais relevantes para a preferência humana por determinada abordagem, a saber: corretude, aderência e completude.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Métricas da base newsmet com prompts 1 (p1) e 2 (p2).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Esse modelo apresentou os melhores resultados em todas as métricas analisadas: maior correlação de Spearman com os julgamentos humanos (ρ = 0,682), maior AUC (0,880) e F1-score máximo (0,727).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Metáforas são figuras de linguagem em que termos são usados fora de seu sentido literal para expressar uma relação implícita de semelhança entre conceitos distintos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No entanto, há uma concentração de estudos em idiomas como o inglês, com menor cobertura voltada ao português do Brasil, especialmente em contextos informais.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Na ausência de uma lista prévia dessas marcas, sua identificação ocorre durante a checagem manual dos resultados, a cada passo do processo.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Considerando todas as dimensões avaliadas, o porte do modelo utilizado teve maior impacto nas diferentes avaliações.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A análise revelou o uso predominante de linguagem simples e cotidiana, sugerindo uma escolha artística por formas de expressão emocional e acessível, possivelmente como estratégia para contornar a censura ao tratar de temas políticos de forma subjetiva.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse contexto, entra a ideia de classificação de sentenças para vincular a tarefa de transcrição com as marcas de pontuação.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Integram o corpus julgamentos cujo acesso é livre nos sites do STF, STJ, TSE, TJSP e TJPE.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Neste trabalho, especificamente, consideramos o inglês como língua original e o português como língua alvo.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Cada texto de julgamento que integra o corpus possui os seguintes metadados: URL de origem do texto, número do processo no órgão que o disponibilizou, número do processo original, classe processual, relator, órgão julgador, data do julgamento e data da publicação.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Por exemplo, a categoria Produção Bibliográfica apresenta as seguintes tags: TRABALHOS-EM-EVENTOS; ARTIGOS-PUBLICADOS; ARTIGOS-ACEITOS-PARA-PUBLICACAO; LIVROS-E-CAPITULOS;CAPITULOS-DE- LIVROS-PUBLICADOS; TEXTOS-EM-JORNAIS-OU-REVISTAS; DEMAIS-TIPOS-DE- PRODUCAO-BIBLIOGRAFICA.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"• Inserção e Troca Aleatória: Para aumentar a variabilidade sintática, conectivos semanticamente neutros (e.g., “assim”, “além disso”) foram inseridos em posições aleatórias e pares de palavras dentro de uma mesma sentença foram trocados de posição (random swap).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Cabe destacar que o objetivo deste trabalho não é comparar o desempenho entre os algoritmos, mas sim investigar o potencial de cada um para gerar tópicos coerentes e diversos, respeitando suas limitações e a depender da seleção de hiperparâmetros adotada.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"A ausência de um modelo similar com pré-treinamento específico em textos científicos do português evidencia uma lacuna tecnológica e uma oportunidade de pesquisa.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"é a quantidade de documentos no tópico e Palavras Representativas são as palavras mais relevantes do tópico.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Para a representação da informação extraída dos dicionários de latim, foram selecionadas desse módulo três classes de objetos: LexicalEntry, LexicalSense e Form.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O modelo foi treinado com, respetivamente, sete subcategorias, que permitem classificar os animais e as plantas de acordo com uma tipologia genérica mas distintiva: peixe, pássaro, mamífero, réptil, inseto, e outros que não consigam ser classificados nas subcategorias anteriores e, para as plantas, ervas, árvores, cereais, vegetais, frutos e outros não incluíveis nas anteriores.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Um ponto que destacamos para os próximos treinos é reduzir a quantidade de falsos negativos para essa classe do modelo.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Destaca-se que a anotação de um corpus jurídico traz vários desafios, sendo que o estudo e as decisões de anotação em si já são contribuições relevantes.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"No entanto, é relevante observar quais critérios foram mais influentes no processo de avaliação.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Um exemplo relevante é o Reconhecimento Automático de Fala (RAF), cujas transcrições geralmente não contêm pontuação, o que pode comprometer a legibilidade e afetar tarefas downstream, como tradução automática e análise semântica.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Isso pode ser observado na Tabela 2, que mostra algumas métricas de complexidade textual extraídas pela ferramenta NILC-Metrix.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Detecção Automática de Expressões Idiomáticas em PT-BR O método proposto para detecção automática de expressões idiomáticas em português brasileiro baseia-se no modelo BERTimbau e no fine-tuning de modelos de arquitetura BERT para o português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Avançando nessa direção, exploramos o uso de LLMs comerciais e abertos de menor porte, para investigar seu potencial na criação de recursos metafóricos em português.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Pesquisas sobre vieses algorítmicos em sistemas de IA indicam que a maioria dos modelos disponíveis reflete padrões culturais dominantes, negligenciando grupos marginalizados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"É nesse cenário que os corpora de textos jurídicos, bem como léxicos especializados nesse gênero, ganham importância para a área de Processamento de Linguagem Natural (PLN).",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Trabalhos Relacionados Esta seção aborda trabalhos relacionados voltados à tradução automática de metáforas e à construção de recursos linguísticos que envolvem linguagem figurada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"61 do Decreto-Lei nº 2.848”.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O concurso é tradicionalmente voltado à formação de um corpo diplomático com sólida base humanística, domínio técnico e sensibilidade intercultural, sendo considerado um dos concursos públicos mais prestigiados e desafiadores do país2.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O método promete um alto potencial de reuso, ligado tanto a um grau de generalização suficiente para se adaptar a qualquer texto dicionarístico, antigo ou moderno; também serve de preparação para a representação individualizada das informações por meio de ontologias específicas (e.g.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No caso das expressões idiomáticas, que muitas vezes preservam estrutura gramatical comum mas implicam significados não-composicionais, essa atenção sintática localizada mostra-se eficaz.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Um conceito-chave nesse sentido é o de interoperabilidade, definido como “dimensão da capacidade de diferentes sistemas, organizações e\/ou indivíduos para trabalhar em conjunto em busca de um objetivo comum”.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A análise comparativa destes envolveu os valores de métricas de avaliação, o tempo total gasto na etapa de treinamento (ou fine-tuning) e a dimensão dos modelos em termos de quantidade de parâmetros e tamanho em disco.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Cada categoria é relacionada a um conjunto de tags granulares do XML.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O Random Forest seguiu a mesma linha, enquanto o inglês apresentou melhor desempenho em seis testes realizados no conjunto de dados Scielo, no MQD foi melhor em apenas três.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"De forma similar, a confusão entre “B” (Contexto) e “G” (Lacuna), e entre “P” (Propósito) e “C” (Conclusão), embora menos frequente, reflete a dificuldade inerente em delimitar precisamente onde a contextualização termina e a identificação da lacuna começa, ou onde o propósito do estudo é reafirmado na conclusão.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No que se refere ao léxico, há uso de palavras e expressões pouco frequentes, além de uso de expressões em latim, o que denota tanto erudição quanto reserva de domínio para autores versados no direito.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"No contexto deste trabalho, ele quantifica o grau de concordância das medidas obtidas por diferentes LLMs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Apenas a Regressão Logística apresentou uma pequena superioridade do idioma inglês nos dois conjuntos de dados.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"catálogos de autoria para nomes de escritores, descritores morfológicos para informações gramaticais, etc.).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em situações de alta incerteza, LLMs tendem a gerar respostas longas, compostas por informações irrelevantes à pergunta e por formulações evasivas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"entre épocas consecutivas seja inferior a 0, 0005.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Segundo, falta um corpus multidisciplinar para o progresso científico em PLN biomédico para o português brasileiro.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os modelos selecionados para ajuste e comparação foram: XLM- RoBERTa, Albertina PT-BR, e mBERT.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O critério de aceitação é dinâmico: a distância deve ser menor que 1 3 do tamanho da resposta esperada (sendo 1 o valor mínimo), considerando assim a quantidade de caracteres da palavraalvo na comparação, que ocorre exclusivamente com o gabarito.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A precisão, recall e f1-score geral demonstram avanços, especialmente na predição de vírgulas (<comma>).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Estudos anteriores abordam desde traduções interlinguísticas específicas até comparações entre tradutores humanos, sistemas neurais de tradução automática (Neural Machine Translation systems, NMTs) tradicionais e LLMs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em conjunto, os modelos fornecem perspectivas complementares sobre o corpus: o BERTopic possui um viés político-cultural, decodificando as intenções críticas e estratégias metafóricas dos artistas, enquanto o GSDMM faz um registro emocional, capturando as manifestações concretas da vivência coletiva.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Essa abordagem multidimensional permite avaliar simultaneamente a consistência interna dos tópicos e sua distinção mútua, atendendo aos critérios estabelecidos na literatura para análise de modelos temáticos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para cada item T orig i, obtemos um vetor de avaliações, com métricas aplicadas a cada modelo, yi = \u0010 S \u0010 T orig i, T alvo ij \u0011\u0011k j=1.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Nesse trabalho, capturamos esse fenômeno a partir do critério de aderência.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"A busca pelo sistema linguístico desse corpus, por exemplo, verificar se as etiquetas POS mais frequentes anotadas pelo modelo estavam corretas seguindo um padrão teórico quando revisadas pelos humanos é apresentada por meio dos gráficos 1 a 4.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Dos dois modelos em português, aquele adaptado a partir da camada codificadora do T5 foi o que mais se destacou, uma vez que performou extremamente similar ao DistilBERT Portuguese, mesmo possuindo menos de metade da quantidade de seus parâmetros e, consequentemente, demandando um tempo significativamente menor na etapa de fine-tunning.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os URI obtidos são então atribuídos às respectivas entradas lexicais por meio da propriedade canonicalForm.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A sequência de palavras que forma a EM precisa ser potencialmente ambígua, isto é, deve possuir significados tanto idiomático quanto composicional.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Os corpora têm sido utilizados em diversas tarefas de anotação e para criação de sistemas de PLN.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nos casos de discordância com a anotação original, as traduções foram literais, como “She writes the office” traduzida por “Ela escreve no escritório” ou “Ela escreve The Office”, em vez de sentidos esperados como “projetar” ou “customizar”.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Incluem-se as métricas baseadas em sobreposição de n-gramas, como BLEU e ROUGE 7, além do BERTS- core, que considera similaridade semântica via embeddings.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Comparaç ão das Métricas dos Modelos de Linguagem Modelo AUC F1-score máximo Limiar ótimo Spearman BERTimbau (Contexto) 0,880 0,727 0,652 0,682 Albertina (Contexto) 0,847 0,706 0,770 0,622 BERTimbau (Palavra) 0,815 0,637 0,877 0,532 Albertina (Palavra) 0,741 0,605 0,993 0,439 Conforme exposto na Tabela 1, o modelo BERTimbau, utilizando contexto, apresentou o melhor desempenho.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"• Linguagem – A redação está clara, bem estruturada e sem desvios linguísticos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"De forma semelhante, o DistilBERT Portuguese é um modelo destilado a partir de um modelo BERTimbau, que é um modelo BERT treinado exclusivamente em português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Comparaç ão quantitativa com o trabalho de.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Estudos anteriores avaliaram modelos em tarefas como produção de resumos, redações do ENEM, TOEFL e GRE, geralmente com métricas de referência automáticas como BLEU e ROUGE.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Conclusão Este trabalho apresentou a criação de um classificador para a detecção de movimentos retóricos, baseado no modelo DistilBERT e no CorpusDT.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os nomes próprios (PROPN) é indicativo de Entidades Nomeadas (EN) que o modelo não conseguiu identificar.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Observe a anotação da abrevição ‘TX’ em 1a.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Ademais, conjecturamos que esse conjunto, por estar associado ao ingresso em uma carreira de elevada complexidade, como a diplomática, apresenta características distintas quando comparado, por exemplo, aos textos produzidos por candidatos do Exame Nacional do Ensino Médio (ENEM), os quais atualmente compõem uma parcela significativa dos recursos disponíveis para a análise de redações em português.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"• Nº de caracteres diferentes no token Verificou-se que a diferença entre as versões parecia ter tendencialmente maior impacto no início da expressão, no B, especialmente quando se verificava que o número de caracteres diferentes no token era de 2 ou mais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"É importante ressaltar que este conjunto de dados não constitui uma base acumulativa, pois os dados variam entre os anos mencionados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"4º É dever da família, da comunidade, da sociedade em geral e do poder público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Gráfico de Loss e Perplexity do Cenário 1.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Como as redações geradas automaticamente se comparam às redações dos candidatos em termos de métricas linguísticas?; QP3.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Também foi realizada a construção de um vocabulário contendo todas as palavras do conjunto de treinamento.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A avaliação do impacto do idioma nesses contextos se mostra como uma boa oportunidade de trabalhos futuros.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para responder à QP2, a Figura 3 apresenta uma projeção 2D, via t- SNE, dos vetores de medidas do NILC-Metrix para as redações originais e as geradas pelos LLMs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"2Corpus anotado linguisticamente com estruturas arbóreas para as relações sintáticas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Os principais motivos de preferência por um modelo 4https:\/\/github.com\/Lucas-Darcio\/LattesRex ou outro foram aderência, completude e corretude, Figura 4.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No entanto, enquanto no conjunto de dados Scielo o português obteve desempenho superior em todos os testes, no conjunto de dados MQD o inglês obteve desempenho superior em cinco dos sete testes.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Mais recentemente, a plataforma Science Tree foi proposta para construir e explorar árvores genealógicas acadêmicas de pesquisadores brasileiros usando dados da Plataforma Lattes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para identificação dos áudios, utilizamos como entrada do sistema as imagens do espectrograma, que correspondem a \"uma representação visual do espectro de frequência de um sinal de áudio ao longo do tempo\".",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"O classificador automático alcançou um Kappa de 0,45 e uma acurácia de 73%, com um F1-Score macro de 0,50, 1O coeficiente Kappa mede a concordância entre anotadores, ajustada para o acaso.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A longo prazo, objetiva-se compreender como essas narrativas impactam dinâmicas sociais contemporâneas em redes sociais, especialmente em contextos de desinformação.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para acompanhamento da qualidade da anotação, foram utilizados a ferramenta de validação do projeto UD e o sistema Verifica-UD.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Benchmarks como o SciAssess foram propostos para avaliar a proficiência científica desses modelos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O projeto das Dependências Universais As DU apresentadas por, é uma proposta de anotação morfossintática baseada em estudos de tipologia linguística com o fim de desenvolver um sistema de anotação consistente entre as línguas, e que possa ser utilizado com eficiência em tarefas de PLN que possam ser aplicadas a diversos idiomas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Detalhamos os três módulos a seguir.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Os resultados foram registrados na coluna category.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Os resultados mostraram que não há uma combinação melhor em todos os conjuntos de dados, e que a combinação escolhida pode afetar significativamente o desempenho preditivo do classificador.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Incluem sinais vitais, resultados de exames e procedimentos realizados, sendo redigidos rapidamente por profissionais de saúde.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para a classe sujeito e objeto complexos, o modelo apresentou taxa de acerto de 29 casos, mas incorreu em aproximadamente 17 erros, nos quais confundiu tais estruturas com a classe sujeito e objeto simples.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Verificou-se que o modelo não consegue reconhecer as expressões ”pexe” e ”peyxe” (não normalizada) na categoria FAUN FISH, facto que pode explicar a diminuição do número de expressões na versão não normalizada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No entanto, há métodos alternativos de correção e\/ou aplicação de técnicas computacionais ao processo.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O pré-processamento incluiu o mapeamento de símbolos de pontuação, a construção de vocabulário, o uso de embeddings GloVe de 300 dimensões e a utilização de uma rede highway.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Configurações experimentais Modelos Selecionamos nove modelos, dois LLMs comerciais com reconhecido desempenho geral, GPT-4o-mini e Gemini 2.0 (versão Flash-Lite, para equilibrar recursos e desempenho), quatro LLMs mais acessíveis, com desempenho de destaque para seu porte e capacidades multilíngues: Gemma-3- 12B, Llama 3.1-8B, Ministral-8B e Qwen 2.5-7B, e três modelos específicos para tradução: GemmaX2- 28-9B, Opus-MT-en-ROMANCE e NLLB-200-3.3B.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Embora ausente no Chatbot Arena, o Sabiá-3 foi incluído por seu destaque entre os principais LLMs em português, alinhado ao foco deste estudo.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Avaliação Humana Especificação Com base em trabalhos anteriores de avaliação humana de traduções e de traduções de metáforas em outros idiomas, adotamos oito critérios3 para a inspeção manual: (1) Fluência: A tradução soa natural e está gramaticalmente correta; (2) Inteligibilidade: O sentido metafórico é claro, mesmo que adaptado; (3) Compreensão: O leitor entende a metáfora, sua intenção e possíveis nuances culturais ou emocionais; (4) Equivalência Total: A tradução mantém o sentido literal e o metafórico original; (5) Equivalência Parcial: A metáfora é preservada, mas com imagem ou forma diferente; (6) Não-equivalência: A tradução perde o tom metafórico, alterando o sentido literal e contextual; (7) Tradução incorreta: A palavra-alvo foi mal traduzida, mudando seu sentido literal e contextual; (8) Não-tradução: Tradução totalmente incorreta ou sem relação com o texto original.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"A abordagem de Teufel e Moens demonstrou a viabilidade da classificação retórica a partir de características de superfície e estabeleceu uma base metodológica que influenciou diversos trabalhos subsequentes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Comparaç ão quantitativa dos modelos Modelos Coerência C V Coerência NPMI Média das Coerências Diversidade Inverted RBO Média das Diversidades BERTopic 0,455 -0,426 0,014 0,927 0,997 0,962 GSDMM 0,407 -0,125 0,141 0,820 0,984 0,902 Na avaliação da coerência, que mede a interpretabilidade dos tópicos, o GSDMM apresentou um desempenho médio superior ao do BERTopic.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Isso motiva o uso de arquiteturas como a Geração Aumentada por Recuperação (RAG), que combina recuperação de trechos com geração textual.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os modelos concentraram-se nos níveis 4 e 5, indicando boa capacidade de captar metáforas conceituais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O GitHub1 deste trabalho é público e gratuito e conta com o dataset originado e demais códigos relacionados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No entanto, da mesma forma que ocorreu com a precisão do verbo direto, deve-se ressaltar que a quantidade de frases utilizada ainda é limitada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Em cada um dos casos de teste, foram criados dois modelos de classificação, um utilizando o texto em português e o outro em inglês.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Considerando apenas os resultados dos testes em que houve diferença estatística, tem-se que com o Naive Bayes o português foi melhor em quatro testes no conjunto de dados Scielo, porém foi pior em cinco testes no MQD.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Embora o domínio-fonte da metáfora seja o mesmo (guerra), o tipo de ação usado difere (atirar\/derrubar vs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A Figura 3(b) mostra a distribuição das classes gramaticais (POS tags) nas expressões identificadas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Análise do modelo para a classificação das sentenças faladas Classes Precision Recall F-score Accuracy Sujeito e objeto complexos 0.90 0.77 0.83 0.82 Sujeito e objeto simples 0.75 0.89 0.81 Verbo transitivo direto 0.85 0.85 0.85 0.89 Verbo transitivo indireto 0.91 0.91 0.91 Anti topicalizada 0.59 0.55 0.57 0.60 Canônica 0.58 0.74 0.65 Topicalizada 0.68 0.49 0.57 Fonte: Dados da pesquisa A (Tabela 01) mostra que, quando o modelo classifica uma frase como tendo sujeito e objeto complexos, ele apresenta uma precisão de 0.90; o recall de 0.77 mostra que ele identifica 77% das frases com sujeito e objeto complexos; o f-score de 0.83 indica que o modelo tem algumas dificuldades em classificar categoria.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Cada música coletada na etapa anterior foi consultada individualmente, utilizando título e artista como parâmetros de busca, e apenas os textos líricos foram extraídos, sem considerar anotações, traduções ou comentários da plataforma, sendo esta etapa essencial para obter o conteúdo textual a ser analisado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os modelos treinados com textos em inglês foram melhores em cinco testes no Scielo e em quatro no MQD.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Uma das categorias não obteve casos de teste e ficou com avaliação nula.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"(b) Exemplo de expressão identificada, corretamente.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Quando é fornecida uma tupla desconhecida, um classificador KNN busca no espaço pelas k tuplas de treinamento que estão mais próximas da tupla desconhecida.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A importância da palavra deve aumentar proporcionalmente à sua frequência no documento, mas, ao mesmo tempo, sua importância deve diminuir proporcionalmente à frequência da palavra nos outros documentos do corpus.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A seguir, são detalhadas cada uma das etapas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Os resultados reportaram um acordo classificado como apenas “moderado” (Kappa de 0,535) para o subcorpus de Ciências Físicas e Engenharia.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A função de marcar uma exceção pode ser desempenhada por uma palavra única (“exceto”, “salvo”, “menos”, “excluindo”, etc.) ou por uma locução (“com exceção de”, “a não ser”, “a não ser que”).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Entretanto, tarefas como essa, denominadas de geração de texto com fim aberto 1Informações sobre o CACD (Open-Ended Language Generation — OENLG), definidas por receberem entradas restritas, mas permitirem muitas respostas distintas plausíveis, ainda são particularmente desafiadoras em termos de avaliação.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"O protocolo adotado simulou o uso real do sistema, permitindo a análise do desempenho gerativo das LLMs e a comparação entre as arquiteturas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"As expressões candidatas foram geradas via sliding window sobre a sequência de tokens, com tamanho n variando de 2 a 3 palavras consecutivas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Essa vantagem foi impulsionada por um resultado significativamente menos negativo na métrica NPMI, embora o BERTopic tenha registrado um valor ligeiramente maior na Coerência C V.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Na Seção 4, os recursos lexicais são apresentados.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A metodologia empregada foi fundamentada no pro- jeto Punctuation-Restoration, desenvolvido por Luo1.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Também compusemos um almanaque, ou seja, um léxico de entidades nomeadas que ocorrem no corpus jurídico em questão.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Ao longo da fase de treinamento, o decodificador CRF facilita a aprendizagem das dependências sequenciais entre as pontuações, contribuindo significativamente para o aprimoramento da precisão na restauração.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Não há uma lista universal ou exaustiva de stopwords e frequentemente cada domínio ou idioma tem seu próprio conjunto de stopwords.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No contexto generativo, o LL- Music combina LLMs e BERTopic para modelagem de tópicos em letras de funk, revelando a presença de discursos periféricos urbanos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Havendo assim, a necessidade de desenvolver conjuntos de dados compartilhados e métodos padronizados permitindo comparações entre idiomas, além da criação de diretrizes estruturadas com informações linguísticas específicas, incentivando estudos sobre como as particularidades de cada língua podem contribuir para avanços metodológicos no PLN.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Apesar do método automatizado, a abordagem não suporta a correção por resposta aceitável.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Pré-processamento para o GSDMM Em contraste com a abordagem anterior, o GSDMM é um modelo probabilístico que opera sob o paradigma Bag of Words.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Formalização Considere um texto Torig na língua original.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"As três primeiras métricas são índices de leiturabilidade que se aplicam ao escopo de sentenças, sendo que o PortJur foi considerado o mais complexo pelas duas primeiras e o segundo mais complexo pela terceira delas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os resultados apresentados na Tabela 3 indicam que a predição de vírgulas (<comma>) é mais eficaz em comparação com a predição de pontos (<period>).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Segundo eles, há uma vontade de conversa, uma dialogia entre um eu coletivo, de indivíduos ou dos povos indígenas, e um destinatário institucionalizado na forma de autoridade governamental ou diluído em termos como “sociedade brasileira”, “brasileiros”, “imprensa”, “autoridades públicas” ou “para o mundo”.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nos textos das leis, a forma de menção faz uso de preposições e parte do mais específico para o mais geral, usando a preposição “de”, que caracteriza o caso genitivo: “alínea f do inciso II do art.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"não contextual) mais eficazes para a tarefa de avaliação semântica.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Essa medida reflete, de forma direta, o grau de confiança do modelo em suas previsões.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Especialmente, neste trabalho, buscamos também avaliar o desempenho de LLMs na geração de redações nesse contexto, comparando-as com as produções humanas coletadas.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Como destacado por Benevides-Pereira, a sobrecarga de tarefas dos docentes frequentemente limita o tempo disponível para a leitura e o acompanhamento individualizado dos alunos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Tempo Épocas Acurácia Precisão Recall F1-Score Encoder-only 155.544s 96,72% 96,81% 96,72% 96,71% Decoder-only 245.359s 95,05% 95,26% 95,05% 95,05% Transformer 303.574s 95,76% 95,84% 95,76% 95,77% DistilBERT 3985.493s 89,39% 90,13% 89,39% 89,31% DistilBERT (PT) 4367.343s 91,19% 91,30% 91,19% 91,18% T5 Encoder (PT) 1645.705s 91,19% 91,21% 91,19% 91,19% 5.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Segundo a literatura especializada, expressões idiomáticas são caracterizadas por estrutura sintática, complexidade semântica e composicionalidade.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Este trabalho propõe uma abordagem para restaurar a pontuação em textos coloquiais em pt-BR, a partir de transcrições de áudio, utilizando uma arquitetura neural híbrida com embeddings GloVe, rede highway, Bi-LSTM, self-attention e CRF, treinada com dados do IWSLT (2014–2016), que contém transcrições de palestras TED traduzidas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Autores em apresentam um corpus para avaliar modelos em configurações zero-shot, one-shot e fewshot, sobre o qual demonstraram que, embora os modelos pré-treinados tenham dificuldade no cenário zero-shot, apresentam um bom desempenho em cenários one-shot ou fewshot.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Compensação por Verbosidade Observou-se que as contrapartes menores dos modelos, ao se depararem com lacunas informacionais ou com a necessidade de realizar inferências mais complexas a partir dos dados do currículo, tendem a gerar respostas prolixas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Isso comprova a robustez da estratégia combinada baseada em atenção, similaridade e penalização de uso literal, que atuou como filtro eficaz contra ambiguidades lexicais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Por volta de 2008, de modo a tornar esta coleção acessível a um público mais alargado, e já antevendo a possibilidade de processamento computacional, os textos da parte sul de Portugal continental começaram a ser transcritos para suporte digital e acabaram disponíveis online.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os resultados demonstraram que o BioBERT superou significativamente o desempenho do BERT e de outros modelos de estado da arte em tarefas como reconhecimento de entidade nomeada, extração de relações e resposta a perguntas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O corpus totaliza 30,7 GiB de texto bruto de dados judiciais, legislativos, acadêmicos, notícias e outros documentos relacionados.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A plataforma do projeto (https:\/\/cartasindigenasaobrasil.com.br\/) disponibiliza gratuitamente cartas públicas escritas por indivíduos, povos e organizações indígenas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Após revisão humana as sentenças foram exportadas da ferramenta Arborator em arquivos no formato CONLLU.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Esse modelo tem revolucionado os estudos sintáticos e permitido o desenvolvimento de sistemas computacionais de análise textual (como part of speech taggers e parsers) do estado da arte para muitas línguas, incluindo o português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O prompt de sistema instrui a LLM a atuar como um classificador inteligente, seguindo o conjunto predefinido de categorias, acompanhadas de suas descrições detalhadas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O conceito de entoação é fundamental para compreendermos a diferença na organização e na combinação dos elementos sintáticos, pois ele revela a marcação de graves e de agudos ao longo da cadeia da fala, como dizem Barbosa (2019, 2022) e Lucente.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Somando a isto, foi aplicado um TF-IDF com min df = 0,01 e max df = 150 no conjunto de dados a fim de eliminar potenciais ruídos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Já o CTC apresenta correlações majoritariamente negativas — e mais significantes —, indicando possível ausência de referências factuais importantes nos textos gerados pelos LLMs.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Metodologia para comparaç ão dos modelos de AM em classificaç ão de textos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Paralelamente, conduziremos uma avaliação humana criteriosa de uma amostra do conjunto Diplomatrix-BR-gen, bem como do próprio processo de atribuição de notas, visando garantir rigor e confiabilidade na análise.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Essa média reflete a densidade típica de textos do domínio jurídico, marcados por construções sintáticas longas e complexas, além de um vocabulário especializado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No conjunto de dados composto por resumos científicos da Scielo, os textos são classificados conforme as oito áreas do conhecimento mencionadas anteriormente.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Diante desse cenário, torna-se relevante investigar formas de apoiar a interpretação desses perfis, por meio de recursos computacionais que facilitem consultas específicas a currículos extensos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A acurácia do modelo para a classificar a dimensão dos sujeitos e dos objetos foi de 0.82, mostrando que apresenta acerto em apenas 82% da entrada e comete 18% de erro.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Trabalhos Relacionados O REN representa uma tarefa frequente no Processamento de Linguagem Natural, com uma série de estudos já realizados para o português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A interoperabilidade sintática se baseia em especificações de formatos de dados e protocolos de comunicação que garantem a intercomunicação e a troca de dados, porém sem garantias de consenso sobre a interpretação desses dados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Um panorama quantitativo dos resultados do processo de pareamento dos três dicionários é fornecido na Tabela 2.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Para a classe das frases topicalizadas, o modelo apresenta uma precisão mediana de 0.68; o recall acompanha o valor da precisão com o valor de 0.49; o f-score do modelo foi de 0.57 com um desempenho abaixo da média, mas com valor maior que para a classificação das frases anti topicalizadas e canônicas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No tópico a seguir, apresentaremos análise e resultados que obtivemos com a criação do modelo.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Tal contexto pode explicar por que o tópico, Fé e Devoção, relacionado à religião aparece como o mais representativo.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Diferentes tamanhos de lote foram explorados, e um batch size de 8 com 2 passos de acumulação de gradiente (resultando em um lote efetivo de 16) ofereceu o melhor equilíbrio entre eficiência computacional e generalização.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A sentença mais longa do corpus possui 451 tokens.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No entanto, a concordância moderada em XCOMET-XL sugere divergências nos aspectos mais finos de fidelidade de sentido.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Albertina PT-PT é um modelo de linguagem da família BERT, desenvolvido para o português europeu.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Treinamento e Teste do Cenário 1 O gráfico de loss e perplexity (ver Figura 2) ilustra a evolução do modelo durante o treinamento.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Tarefas de OENLG requerem avaliação humana rigorosa, dada a fragilidade de métricas, e a ausência desta é uma limitação do presente artigo.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Modelo BLEU ROUGE BERTScore BLEURT COMET22 Kiwi-XL XComet-XL ✓ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✓ ✗ ✓ ✗ GemmaX2-28-9B 0,305 (0,439) 0,694 (0,327) 0,760 (0,305) 0,867 (0,143) 0,933 (0,088) 0,975 (0,028) 0,647 (0,633) 0,978 (0,147) 0,881 (0,137) 0,951 (0,040) 0,692 (0,388) 1,010 (0,122) 0,966 (0,053) 0,998 (0,010) Opus-mt-en-ROMANCE 0,231 (0,391) 0,548 (0,354) 0,749 (0,275) 0,810 (0,149) 0,928 (0,082) 0,962 (0,030) 0,614 (0,583) 0,864 (0,307) 0,862 (0,136) 0,931 (0,054) 0,700 (0,338) 0,977 (0,162) 0,952 (0,088) 0,995 (0,018) NLLB-200-3.3B 0,070 (0,191) 0,399 (0,360) 0,464 (0,358) 0,720 (0,214) 0,799 (0,112) 0,935 (0,056) -0,265 (0,887) 0,616 (0,518) 0,667 (0,188) 0,885 (0,111) 0,544 (0,414) 0,903 (0,258) 0,825 (0,205) 0,959 (0,113) As Tabelas 1 e 3 indicam ausência de variação significativa entre os prompts.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Traduções de Metáforas A tradução automática de metáforas é um tema interdisciplinar que envolve linguística, estudos da tradução e processamento de linguagem natural (PLN).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No Brasil, comunidades indígenas, quilombolas e outros grupos minoritários são alvos frequentes de desinformação, e as tecnologias de IA atuais não são adaptadas para suas realidades.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"No contexto da língua portuguesa, em que os recursos computacionais para essa finalidade são mais escassos, um dos trabalhos pioneiros foi a tese de Feltrim, que desenvolveu o ambiente SciPo, um sistema de auxílio à escrita que incluía o classificador estatístico AZPort.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Essa falha de raciocínio (reasoning failure) acontece quando o conteúdo gerado diverge de fatos verificáveis claramente oferecidos ao modelo, que foi incapaz de raciocinar e inferir a resposta adequada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Muitas vezes, a própria nomenclatura do texto indicava sua natureza epistolar.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O coeficiente Kappa de Cohen (κ) foi de 0,727, indicando uma concordância substancial, de acordo com.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"As EMs precisam ser encontradas nos corpora em sentenças tanto na forma idiomática quanto composicional.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"É importante observar que, mesmo com janelas ampliadas, os modelos Gemini podem ainda enfrentam limitações ao lidar com currículos excepcional- mente longos, como os de pesquisadores com décadas de produção acadêmica contínua.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Alguns estudos apontam que a tradução pode alterar traços semânticos relevantes do texto, como os sentimentos, impactando negativamente a acurácia das tarefas subsequentes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A arquitetura adotada inclui camadas Bi-LSTM, mecanismo de self-attention e decodificador CRF.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Face ao reduzido número de ocorrências, não se avaliou FLORA HERB.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Para fins de anotação sintática, é importante que tudo que esteja dentro da lógica sentencial seja agrupado em uma única sentença, ou seja, é preciso desconstruir a estrutura usual do texto jurídico, eliminando quebras de linhas dentro de uma sentença e excluindo os elementos que constituam informação extra-sentencial, como títulos e subtítulos, que normalmente não são sintaticamente analisados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Ainda que as tentativas de transcrição e edição tenham começado cedo, no século XXI apareceram as de maior envergadura:.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"44), com um prólogo subscrito em 1832.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No entanto, ao aplicar métodos tradicionais como o Latent Dirichlet Allocation (LDA) às letras de música, que marcadas por escassez lexical, uso de interjeições e contextos implícitos, a detecção de padrões temáticos torna-se significativamente mais complexa.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Essa premissa é definida para simplificar o cálculo das probabilidades.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O Tópico 0, Intensidade Amorosa, concentra aproximadamente 17% de todas as composições analisadas; e junto de Cores do Amor e Devoção Amorosa, somam quase 40% e evidenciam a centralidade dos temas afetivos que serão explorados a seguir.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O segundo experimento teve como objetivo inicial medir a eventual interferência das diferenças ortográficas no REN, permitindo avaliar o comportamento do modelo em ambas as versões, normalizada e não normalizada.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No entanto, o desafio de equilibrar as classes sem comprometer a integridade semântica dos dados permanece, evidenciando a necessidade de desenvolver estratégias inovadoras que favoreçam a representação semântica adequada durante o treinamento de modelos de linguagem.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Pode ser utilizada para subsidiar a análise de utilização de vocabulário técnico e formal, centrado em temas jurídicos fundamentais como “direito” (385 ocorrências), “decisão” (74), “processo” (72) e “autoridade” (82), mas também para analisar o vocabulário próprio dos textos do corpus.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Já as métricas semânticas exibiram menor concordância: BERTScore e BLEURT com níveis moderados e XCOMET-XL com acentuada divergência, indicando maior variabilidade na preservação do sentido metafórico.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nosso estudo amplia esse escopo de investigação ao analisar textos avançados no contexto do CACD com métricas sensíveis às nuances argumentativas e linguísticas.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Último acesso em 21\/11\/2023 Support Vector Machine (SVM) é um algoritmo que utiliza um mapeamento não linear para transformar os dados de treinamento originais em uma dimensão mais alta.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Além disso, o PortJur tem as sentenças mais longas (linha 4 da Tabela 2) e o maior tamanho médio das palavras de conteúdo (linha 5).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Com os hiperparâmetros definidos, o modelo foi submetido ao treinamento final.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Além disso, foi integrada ao modelo uma penalização baseada em heurísticas de literalidade.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No entanto, a classificação para verbos transitivos diretos indica que o sistema tem dificuldade em reconhecer todos os verbos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os demais quesitos são do tipo “Sim” ou “Não”.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Desse modo, o recurso construído apresenta potencial significativo para fins educacionais e de análise da produção textual, em geral.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse cenário, a Modelagem de Tópicos, técnica de Processamento de Linguagem Natural (PLN) que identifica automaticamente temas com base na coocorrência lexical, revela-se útil para análise exploratória de grandes volumes textuais, dispensando anotações manuais.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"LLMs como Geradores de Redações de Diplomatas O processo de geração adotado compreende três etapas principais: (i) escolha dos modelos, (ii) formulação dos prompts e (iii) definição das métricas utilizadas para avaliação.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"A maior prevalência de cartas com sentimento negativo (em comparação a positivo) foi na temática “denúncia”, enquanto as com sentimento positivo se concentraram em “educação”.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Conclusão Neste trabalho, teve-se como proposta desenvolver um modelo treinado de rede neural artificial, utilizando técnicas de processamento de linguagem natural, para a restauração de sentenças coloquiais no idioma português do Brasil, visando aprimorar a qualidade das transcrições de áudio.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A acurácia observada por inspeção manual em uma amostra de 50 cartas foi satisfatória (>80%).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"com NOUN o rótulo mais corrigido, enquanto o gráfico 2 mostra as etiquetas DepRel mais alteradas com a revisão humana, sendo o primeiro lugar para nmod.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"As redações de autoria humana, descritas na Seção 3 e com notas oficiais, serviram como base comparativa, permitindo investigar a correlação entre métricas automáticas e avaliação humana.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A análise concentrou-se na observação direta das palavras mais representativas de cada agrupamento, visando verificar coerência semântica e identificar temas predominantes, sabendo se tratarem de letras musicais.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Todos os arquivos, bem como os códigos utilizados no Google Colab, estão disponíveis no repositório GitHub [link].",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os resultados encontrados nesse trabalho estão mais alinhados com a perspectiva apresentada por Unanue et al.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Metodologia adotada neste trabalho, dividida em três etapas: (1) criaç ão do dataset, envolvendo geraç ão de tokens, rastreamento de playlists, coleta de metadados e complementaç ão manual; (2) préprocessamento das letras e aplicaç ão dos modelos BERTopic e GSDMM; e (3) análise qualitativa e quantitativa dos tópicos extraídos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No total, esses corpora somam mais de 1,5 milhão de tokens.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Disponibilizamos uma solução replicável e aberta, contribuindo para o avanço das investigações sobre o uso de LLMs em documentos semi-estruturados, bem como trazemos observações importantes no que diz respeito à utilização de LLMs em português.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Vários desses trabalhos citam especificamente as dificuldades provenientes do tamanho maior dos textos (em relação a outros gêneros) e do vocabulário mais especializado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Palavras Representativas Intensidade Amorosa amor, vir, esperar, louco, deixar, vida, dia, pensar, hora, levar Cores do Amor amor, dia, coração, cantar, inventar, velho, hoje, lançar, dor, cor Canto Coletivo baby, gente, mundo, cantar, bem, rodar, maria, samba, tempo, gostar Devoção Amorosa amor, sol, amar, deus, medo, comigo, deixar, menina, cair, coração Cenas de Tensão medo, ficar, tempo, tirar, carro, entrar, chorar, mão, disco, papo Jornada Existencial viver, vivo, mundo, outro, senhor, falar, bem, volta, dia, rei Apelos Familiares agora, pedir, outro, doutor, filho, amor, mundo, ficar, mãe, hoje Jornada Popular mamãe, voltar, fim, povo, vida, parte, botar, rua, tempo, feliz Destino Grandioso chegar, duro, virar, cidade, salvar, tocar, grande, rio, brasil, mundo Chamado Espiritual vir, chamar, jesus, cristo, pai, ano, bem, correr, porta, passado Luta Corporal nunca, andar, inferno, corpo, mão, gritar, suor, girar, engano, vida Realidade Onírica sonho, boi, abraço, show, sala, sonhar, pessoa, dança, jantar, acabar Cultura Noturna rock, escuro, cinema, usar, perder, cantar, ninguém, dinheiro, noite, rapaz Hedonismo Rock cheio, menina, banda, felicidade, homem, cama, baixo, deixar, pecado, bota Necessidade e Tensão preciso, proibir, jeito, forte, sim, amigo, tempo, atenção, atento, temer Diferente do BERTopic, a Tabela 2 revela que o GSDMM teve maior dificuldade em gerar tópicos com distribuição uniforme de documentos, mesmo após as diversas configurações de hiperparâmetros testadas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Análise de palavras-chave As palavras-chave mais frequentes extraídas automaticamente incluem: “lideranças”, “organizações”e “território”.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Como exemplo, em “Incumbe ao poder público garantir, à gestante e à mulher com filho na primeira infância que se encontrem sob custódia em unidade de privação de liberdade, ambiência que atenda às normas sanitárias e assistenciais do Sistema Único de Saúde para o acolhimento do filho, em articulação com o sistema de ensino competente, visando ao desenvolvimento integral da criança.”, o objeto direto “ambiência” do verbo “garantir”, e a oração subordinada adverbial “visando a…”, cuja oração matriz é “atenda”, estão separados de seus heads por 26 e 28 tokens, respectivamente.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para que todo o conteúdo recuperado sirva de contexto para a geração, este é avaliado quanto à quantidade de tokens.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"BLEU ROUGE BERTScore BLEURT COMET22 Kiwi-XL XComet-XL p1 p2 p1 p2 p1 p2 p1 p2 p1 p2 p1 p2 p1 p2 GPT-4o-mini ✓ 0,258 (0,404) 0,222 (0,377) 0,665 (0,364) 0,653 (0,375) 0,889 (0,112) 0,882 (0,112) 0,380 (0,793) 0,348 (0,826) 0,822 (0,179) 0,810 (0,182) 0,780 (0,306) 0,765 (0,318) 0,948 (0,085) 0,937 (0,103) ✗ 0,831 (0,308) 0,838 (0,287) 0,939 (0,112) 0,941 (0,110) 0,990 (0,020) 0,991 (0,018) 1,000 (0,194) 1,018 (0,112) 0,961 (0,037) 0,964 (0,026) 1,010 (0,124) 1,008 (0,130) 0,997 (0,017) 0,998 (0,009) Gemini-2.0 ✓ 0,102 (0,238) 0,106 (0,238) 0,539 (0,397) 0,553 (0,407) 0,844 (0,123) 0,845 (0,125) 0,111 (0,879) 0,138 (0,902) 0,735 (0,199) 0,740 (0,201) 0,715 (0,387) 0,698 (0,393) 0,877 (0,161) 0,873 (0,173) ✗ 0,807 (0,317) 0,775 (0,332) 0,929 (0,120) 0,919 (0,125) 0,988 (0,022) 0,987 (0,023) 1,001 (0,157) 0,988 (0,172) 0,961 (0,031) 0,958 (0,035) 1,021 (0,102) 1,018 (0,106) 0,998 (0,006) 0,997 (0,009) Gemma-3-12B ✓ 0,097 (0,225) 0,096 (0,220) 0,545 (0,400) 0,537 (0,392) 0,834 (0,118) 0,829 (0,113) 0,107 (0,900) 0,108 (0,871) 0,734 (0,198) 0,729 (0,193) 0,702 (0,373) 0,699 (0,386) 0,902 (0,141) 0,900 (0,137) ✗ 0,791 (0,312) 0,803 (0,310) 0,918 (0,129) 0,925 (0,123) 0,986 (0,023) 0,988 (0,022) 0,994 (0,152) 0,995 (0,167) 0,959 (0,032) 0,960 (0,032) 1,006 (0,126) 1,011 (0,110) 0,998 (0,009) 0,998 (0,010) Llama-3.1-8B ✓ 0,075 (0,194) 0,062 (0,173) 0,504 (0,359) 0,435 (0,366) 0,822 (0,101) 0,798 (0,103) 0,031 (0,839) -0,138 (0,840) 0,715 (0,184) 0,677 (0,188) 0,677 (0,385) 0,672 (0,394) 0,892 (0,139) 0,881 (0,147) ✗ 0,701 (0,344) 0,672 (0,363) 0,878 (0,154) 0,869 (0,153) 0,979 (0,029) 0,976 (0,029) 0,939 (0,207) 0,917 (0,235) 0,948 (0,042) 0,944 (0,048) 1,007 (0,121) 0,994 (0,143) 0,996 (0,017) 0,994 (0,023) Ministral-8B ✓ 0,090 (0,229) 0,085 (0,210) 0,571 (0,352) 0,561 (0,358) 0,852 (0,106) 0,846 (0,105) 0,170 (0,808) 0,145 (0,809) 0,760 (0,174) 0,750 (0,173) 0,714 (0,357) 0,696 (0,367) 0,925 (0,107) 0,917 (0,116) ✗ 0,745 (0,338) 0,688 (0,380) 0,899 (0,145) 0,875 (0,180) 0,980 (0,030) 0,974 (0,046) 0,935 (0,264) 0,895 (0,334) 0,946 (0,060) 0,944 (0,058) 1,003 (0,114) 0,988 (0,172) 0,995 (0,021) 0,994 (0,020) Qwen-2.5-7B ✓ 0,161 (0,341) 0,257 (0,404) 0,517 (0,368) 0,719 (0,334) 0,849 (0,115) 0,912 (0,103) 0,045 (0,840) 0,490 (0,751) 0,750 (0,189) 0,834 (0,166) 0,739 (0,319) 0,753 (0,309) 0,906 (0,127) 0,947 (0,092) ✗ 0,756 (0,357) 0,804 (0,306) 0,896 (0,179) 0,923 (0,128) 0,978 (0,053) 0,987 (0,023) 0,912 (0,356) 0,995 (0,168) 0,946 (0,060) 0,957 (0,047) 0,956 (0,233) 1,013 (0,117) 0,989 (0,033) 0,998 (0,011) Tabela 2.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Métricas da base manual data com prompts 1 (p1) e 2 (p2).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Em relação às diferenças entre português e inglês, os resultados indicaram que o stemming no português trouxe mais benefícios na recuperação de informações do que no inglês.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nela, distinguemse dois domínios: o domínio-fonte, derivado da experiência humana e responsável por transferir sentido, e o domínio-alvo, mais abstrato e receptor desse sentido.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Partindo do experimento, consideramos o ponto onde o F1 é maximizado como o limiar ótimo.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Metodologia A metodologia adotada neste trabalho foi estruturada em etapas objetivas, visando a criação e preparação de conjuntos de dados que possibilitassem uma análise sobre os impactos das diferenças linguísticas entre o português e o inglês no processamento de linguagem natural.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O segundo critério considerou correspondências endereçadas a destinatários públicos, como representantes do Estado, governantes, órgãos públicos, dirigentes políticos, burocratas, imprensa e organizações civis, incluindo as próprias organizações indígenas e indigenistas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"No contexto técnico, propôs um NMT otimizado para metáforas em textos sobre Big Data, destacando desafios conceituais persistentes.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Para uma visão geral sobre o seu uso na tarefa de previsão de pontuação em contexto, consulte Casanova et al..",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Mapeamento e interligação das entradas A perspectiva de prover interoperabilidade para o conteúdo de dicionários latim-português requer, além de sua modelização, a interligação desse conteúdo entre si e com outros recursos compartilhados.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Adicionalmente, a aplicação de traduções automáticas mostrou-se uma estratégia viável, sem comprometer o nível de acerto dos modelos.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Sua tarefa é propor um título genérico e conciso (até 2 palavras) que capture a ideia central ou a atmosfera sugerida pelo conjunto, buscando transcrever o que os autores podem ter buscado expressar com estas letras.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Foram obtidos 40 mil artigos divididos igualmente entre os oito temas existentes no site: Ciências Exatas e da Terra, Ciências Agrárias, Ciências Biológicas, Ciências Humanas, Ciências Sociais Aplicadas, Ciências da Saúde, Engenharias e Linguística, Letras e Artes.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Ao analisar sob a perspectiva das técnicas de pré-processamento é possível perceber que na maioria dos casos não houve um idioma que tenha se destacado em relação ao outro.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O desempenho do modelo foi notavel- Método Modelo Precisão Revocação F1 TP FP FN One-shot XLM-Roberta 0.887 0.618 0.729 mBERT 0.763 0.803 0.782 Albertina PT-BR 0.899 0.697 0.855 Few-shot XLM-Roberta 0.953 0.803 0.871 mBERT 0.873 0.816 0.844 Albertina PT-BR 0.971 0.882 0.924 Fragmento de Transformer BERTimbau 1.000 0.667 0.800 Tabela 1.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Esse cenário indica um campo promissor para pesquisas futuras, voltadas tanto à identificação dessas influências quanto ao desenvolvimento de abordagens mais adequadas para a língua portuguesa.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"As principais técnicas empregadas foram: • Retrotradução (Back-translation): Cada sentença do corpus original foi traduzida para o inglês e, em seguida, traduzida de volta para o português.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"4Hub no Hugging Face: Sasidhar1826\/common metaphors detection dataset que quatro expressões também poderiam ser consideradas como contendo expressões metafóricas5.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Uma função específica foi implementada para detecção de contextos que indicam uso literal de uma expressão.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Com chunks que respeitem a janela de contexto da LLM, são realizadas múltiplas requisições parciais até que todo o conteúdo seja processado.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Observou-se que este uso é transversal às várias categorias, encontrando-se casos de palavras com ”y” que são muitas vezes reconhecidas, como por exemplo ”ribeyro”, com a etiqueta PLC AQU, face a outras semelhantes que não são reconhecidas, como no exemplo dado.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Contudo, não pode ser encarada de ânimo leve, sob pena de desvirtuar as características do discurso original.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Neste trabalho, foi aplicado o melhor modelo de REN desenvolvido para as MPs até o momento.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O decodificador CRF é integrado à arquitetura para otimizar a sequencialização das pontuações restauradas, sendo utilizado na construção de camadas de RNN densamente conectadas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Dados Os dados utilizados neste trabalho são provenientes da aplicação de testes cloze que ocorreu no Colégio de Aplicação da Universidade Federal de Sergipe (CODAP\/UFS).",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Segundo nosso conhecimento, os resultados obtidos foram superiores aos modelos de detecção de movimentos retóricos existentes para a língua portuguesa.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"árvores de sentenças no Arborator.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Valores próximos de 1 indicam alto acordo; valores próximos de 0 indicam que a concordância não é maior do que o esperado por sorte.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O objetivo é verificar se a retrotradução oferece uma medida indireta de qualidade e se a convergência entre modelos pode indicar a adequação das traduções.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Neste trabalho, utilizamos modelos baseados em transformers, diferente do de, que se baseou em modelos estáticos.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Todos os recursos produzidos neste trabalho estão publicamente disponíveis para os interessados no portal web do projeto POeTiSA5, iniciativa a qual este trabalho se vincula.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"O CountVectorizer com min df = 3 e max df = 0.6 e stopwords recebendo uma lista de stopwords fornecidas pelo NLTK (Natural Language Tool Kit) foi utilizado para a contagem e a filtragem dos termos nos tópicos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"O pipeline consistiu em: (i) conversão para minúsculas; (ii) remoção de pontuação; (iii) remoção de stopwords, verbos de ligação, interjeições, marcas da oralidade e palavras com baixo poder semântico; e (iv) lematização dos termos.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Stopwords ocorrem com mais frequência ao se agregar um corpus de texto com base em tokens singulares e verificar suas frequências.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse caso, além de comparar com as múltiplas referências, também verificamos a aderência com a instrução da prova.",
+    "estilo":"Narrativo"
+  },
+  {
+    "frase":"Outros modelos testados apresentaram proporções semelhantes.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Já na classificação da posição de sujeito e objeto nas sentenças é muito baixa 0.60.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"No PortJur, há uma preferência pelo uso de “salvo” e “exceto” como marcadores de exceção.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Seção 3 descreve os experimentos realizados para identificar as expressões idiomáticas.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Hor.”), na versão modelizada cada uma está associada ao seu respectivo elemento, como valor da propriedade lexinfo:note – a saber, a informação gramatical ‘f.’ à classe LexicalEntry, a informação de autoria ’Hor.’ à classe LexicalSense.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Nesse contexto, o estudo de avaliou experimentalmente a Modelagem de Tópicos em um corpus de 45.097 tweets da rede social X2 (antigo Twitter) utilizando cinco técnicas distintas, dentre elas, o GSDMM e o BERTopic.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"0,9411 0,9397 0.9400 Figura 3.",
+    "estilo":"Descritivo"
+  },
+  {
+    "frase":"Foram coletados textos do direito público, de acesso aberto na web, produzidos pelo poder judiciário (principalmente ementas) e pelo legislativo (leis).",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"LLMs têm sido aplicadas para resumir artigos, extrair temas de pesquisa e auxiliar em revisões sistemáticas.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Outro passo importante será expandir o corpus de treinamento através da anotação de novos artigos em português de diferentes áreas do conhecimento, como biologia e física, utilizando como base a metodologia e o esquema de anotação de movimentos retóricos do projeto MAZEA.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Essa melhoria sugere que o modelo está se tornando mais eficiente na identificação correta das posições para inserção de pontuação, embora a complexidade da predição de pontos de interrogação ainda demande atenção específica.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"A garantia de prioridade compreende: a) primazia de receber proteção e socorro em quaisquer circunstâncias; b) precedência de atendimento nos serviços públicos ou de relevância pública; c) preferência na formulação e na execução das políticas sociais públicas; d) destinação privilegiada de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Os temas Intensidade Amorosa e Devoção Amorosa, assim como Cores do Amor, diferentemente do que foi observado no BERTopics, focam na experiência emocional direta e imediata.",
+    "estilo":"Acadêmico"
+  },
+  {
+    "frase":"Esta abordagem não apenas destaca a estrutura da saída do modelo, mas também apresenta métricas fundamentais, tais como: ERR (Erro Relativo de Restauração) e SER (Taxa de Erro de Slot).",
+    "estilo":"Acadêmico"
+  }
+]
